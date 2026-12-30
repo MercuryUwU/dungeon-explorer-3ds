@@ -46,6 +46,10 @@ On the map page, touch the map for a wider or closer view.
 - In the most crowded rooms 4x speed is about 3.4x.
 - Where the guide is not sure, there is no dot, only the text.
 
+## Report a bug
+
+Open a [bug report](../../issues/new?template=bug_report.yml) with your 3DS model, the app version, `/3ds/DungeonExplorer/log.txt` and a photo of the screen.
+
 ## Build
 
 You need devkitARM with libctru, citro2d and citro3d, and `bannertool` and `makerom` in the PATH.
@@ -64,7 +68,7 @@ How it works: both 68000 processors run in an interpreter, and loops in which th
 
 ## Credits and licences
 
-This project is MIT (see LICENSE); the parts below keep their own licences, and the game's art belongs to its owners.
+This project is MIT (see LICENSE); the parts below keep their own licences (texts in [licenses](licenses)), and the game's art belongs to its owners.
 
 - 3DS port and testing: [MercuryUwU](https://github.com/MercuryUwU)
 - [Musashi](https://github.com/kstenerud/Musashi) by Karl Stenerud (68000), `musashi/`
