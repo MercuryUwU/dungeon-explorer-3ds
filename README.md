@@ -19,7 +19,7 @@ It reads your own disc from the SD card. **No game data and no BIOS is in this r
 
 ## Install
 
-1. Download the zip from **Releases**. Install `DungeonExplorer.cia` with FBI, or copy `DungeonExplorer.3dsx` to
+1. **[Download DungeonExplorer-3DS-v1.0.zip](https://github.com/MercuryUwU/dungeon-explorer-3ds/releases/download/v1.0/DungeonExplorer-3DS-v1.0.zip)** and unzip it. Install `DungeonExplorer.cia` with FBI, or copy `DungeonExplorer.3dsx` to
    `/3ds/DungeonExplorer/` for the Homebrew Launcher.
 2. Copy the `.cue` and all `.bin` files of your own disc (US version, unpacked, about 470 MB) to `/3ds/DungeonExplorer/`
    on the SD card.
